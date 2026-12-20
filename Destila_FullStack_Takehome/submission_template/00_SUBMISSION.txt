@@ -1,0 +1,17 @@
+DESTILA TAKE-HOME SUBMISSION (Full Stack)
+Fill in every line. Rename this whole folder to:  Destila_FullStack_FirstnameLastname_YYYYMMDD   (YYYYMMDD = the day you submit)
+
+Full name           :
+Email               :
+Phone               :
+City                :
+
+GitHub repo link    :   (name it destila-fullstack-firstname-lastname; keep data/ out of it)
+Code                :   put all the code you wrote in this folder as 08_code.zip
+Video link          :   (or put the video file in this folder)
+One command to run your app :
+Your November back-test result (one line) :
+
+Hours spent (honest):
+AI tools used       :
+Anything we should know (what you would do with more time, what is not finished):

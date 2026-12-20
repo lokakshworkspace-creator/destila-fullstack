@@ -1,0 +1,1356 @@
+{
+  "import_timestamp": "2026-12-20T11:01:21.251193+00:00",
+  "started_at": "2026-12-20T11:01:15.280094+00:00",
+  "finished_at": "2026-12-20T11:01:21.251193+00:00",
+  "status": "success",
+  "total_files": 15,
+  "totals": {
+    "source_rows": 25115,
+    "imported_rows": 25115,
+    "valid_rows": 24884,
+    "imported_with_warnings_rows": 231,
+    "rejected_rows": 0,
+    "duplicate_rows": 5,
+    "total_warnings": 130
+  },
+  "files": [
+    {
+      "source_file": "customers.csv",
+      "table_name": "customers",
+      "source_row_count": 7,
+      "imported_row_count": 7,
+      "valid_row_count": 7,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "customer_id": 0,
+        "name": 0,
+        "segment": 0
+      },
+      "fk_checks": {},
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "vendors.csv",
+      "table_name": "vendors",
+      "source_row_count": 32,
+      "imported_row_count": 32,
+      "valid_row_count": 32,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "vendor_id": 0,
+        "name": 0,
+        "country": 0,
+        "lane": 0
+      },
+      "fk_checks": {},
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "people.csv",
+      "table_name": "people",
+      "source_row_count": 18,
+      "imported_row_count": 18,
+      "valid_row_count": 18,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "person_id": 0,
+        "name": 0,
+        "department": 0,
+        "role": 0
+      },
+      "fk_checks": {},
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "products.csv",
+      "table_name": "products",
+      "source_row_count": 90,
+      "imported_row_count": 90,
+      "valid_row_count": 90,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "product_code": 0,
+        "name": 0,
+        "type": 0,
+        "category": 0,
+        "uom": 0
+      },
+      "fk_checks": {},
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "bom.csv",
+      "table_name": "bom",
+      "source_row_count": 285,
+      "imported_row_count": 285,
+      "valid_row_count": 253,
+      "warning_row_count": 32,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "fg_code": 0,
+        "rm_code": 0,
+        "qty_per_fg": 0,
+        "bom_version": 0,
+        "bom_status": 0
+      },
+      "fk_checks": {
+        "fg_code": {
+          "checked": 285,
+          "orphans": 0
+        },
+        "rm_code": {
+          "checked": 285,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 255,
+          "record_identifier": "CH-90-BC|RM-GLS-90CV",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-GLS-90CV has bom_status='pending'."
+        },
+        {
+          "source_row_number": 256,
+          "record_identifier": "CH-90-BC|RM-BDY-90B",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-BDY-90B has bom_status='pending'."
+        },
+        {
+          "source_row_number": 257,
+          "record_identifier": "CH-90-BC|RM-BAF-90",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-BAF-90 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 258,
+          "record_identifier": "CH-90-BC|RM-MTR-BLDC",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-MTR-BLDC has bom_status='pending'."
+        },
+        {
+          "source_row_number": 259,
+          "record_identifier": "CH-90-BC|RM-PCB-BLDC",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-PCB-BLDC has bom_status='pending'."
+        },
+        {
+          "source_row_number": 260,
+          "record_identifier": "CH-90-BC|RM-LED-0002",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-LED-0002 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 261,
+          "record_identifier": "CH-90-BC|RM-HRN-BLDC",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-HRN-BLDC has bom_status='pending'."
+        },
+        {
+          "source_row_number": 262,
+          "record_identifier": "CH-90-BC|RM-DCT-0150",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-DCT-0150 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 263,
+          "record_identifier": "CH-90-BC|RM-CTN-CH90",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-CTN-CH90 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 264,
+          "record_identifier": "CH-90-BC|RM-EPS-CH90",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-EPS-CH90 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 265,
+          "record_identifier": "CH-90-BC|RM-OIL-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-OIL-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 266,
+          "record_identifier": "CH-90-BC|RM-BKP-90",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-BKP-90 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 267,
+          "record_identifier": "CH-90-BC|RM-MTB-90",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-MTB-90 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 268,
+          "record_identifier": "CH-90-BC|RM-RMT-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-RMT-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 269,
+          "record_identifier": "CH-90-BC|RM-TCH-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-TCH-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 270,
+          "record_identifier": "CH-90-BC|RM-SCR-0408",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-SCR-0408 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 271,
+          "record_identifier": "CH-90-BC|RM-LBL-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-LBL-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 272,
+          "record_identifier": "CH-90-BC|RM-MAN-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-MAN-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 273,
+          "record_identifier": "CH-90-BC|RM-PBG-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG CH-90-BC / RM RM-PBG-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 274,
+          "record_identifier": "HB-4B-BR|RM-BUR-BR",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-BUR-BR has bom_status='pending'."
+        },
+        {
+          "source_row_number": 275,
+          "record_identifier": "HB-4B-BR|RM-BUR-L",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-BUR-L has bom_status='pending'."
+        },
+        {
+          "source_row_number": 276,
+          "record_identifier": "HB-4B-BR|RM-VLV-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-VLV-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 277,
+          "record_identifier": "HB-4B-BR|RM-KNB-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-KNB-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 278,
+          "record_identifier": "HB-4B-BR|RM-HBF-4",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-HBF-4 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 279,
+          "record_identifier": "HB-4B-BR|RM-PNS-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-PNS-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 280,
+          "record_identifier": "HB-4B-BR|RM-IGN-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-IGN-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 281,
+          "record_identifier": "HB-4B-BR|RM-CTN-HB4",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-CTN-HB4 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 282,
+          "record_identifier": "HB-4B-BR|RM-EPS-HB4",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-EPS-HB4 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 283,
+          "record_identifier": "HB-4B-BR|RM-SCR-0408",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-SCR-0408 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 284,
+          "record_identifier": "HB-4B-BR|RM-LBL-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-LBL-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 285,
+          "record_identifier": "HB-4B-BR|RM-MAN-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-MAN-0001 has bom_status='pending'."
+        },
+        {
+          "source_row_number": 286,
+          "record_identifier": "HB-4B-BR|RM-TAP-0001",
+          "severity": "warning",
+          "issue_type": "pending_bom",
+          "message": "BOM line for FG HB-4B-BR / RM RM-TAP-0001 has bom_status='pending'."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "sales_orders.csv",
+      "table_name": "sales_orders",
+      "source_row_count": 132,
+      "imported_row_count": 132,
+      "valid_row_count": 127,
+      "warning_row_count": 5,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "so_id": 0,
+        "customer_id": 0,
+        "created_at": 0,
+        "due_date": 0,
+        "salesperson_id": 0,
+        "status": 0
+      },
+      "fk_checks": {
+        "customer_id": {
+          "checked": 132,
+          "orphans": 0
+        },
+        "salesperson_id": {
+          "checked": 132,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 14,
+          "record_identifier": "SO-113",
+          "severity": "warning",
+          "issue_type": "cancelled_sales_order",
+          "message": "Sales order SO-113 has status='cancelled'."
+        },
+        {
+          "source_row_number": 65,
+          "record_identifier": "SO-164",
+          "severity": "warning",
+          "issue_type": "cancelled_sales_order",
+          "message": "Sales order SO-164 has status='cancelled'."
+        },
+        {
+          "source_row_number": 76,
+          "record_identifier": "SO-175",
+          "severity": "warning",
+          "issue_type": "cancelled_sales_order",
+          "message": "Sales order SO-175 has status='cancelled'."
+        },
+        {
+          "source_row_number": 100,
+          "record_identifier": "SO-199",
+          "severity": "warning",
+          "issue_type": "cancelled_sales_order",
+          "message": "Sales order SO-199 has status='cancelled'."
+        },
+        {
+          "source_row_number": 109,
+          "record_identifier": "SO-208",
+          "severity": "warning",
+          "issue_type": "cancelled_sales_order",
+          "message": "Sales order SO-208 has status='cancelled'."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "sales_order_lines.csv",
+      "table_name": "sales_order_lines",
+      "source_row_count": 281,
+      "imported_row_count": 281,
+      "valid_row_count": 281,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "so_line_id": 0,
+        "so_id": 0,
+        "fg_code": 0,
+        "qty": 0,
+        "unit_price": 0
+      },
+      "fk_checks": {
+        "so_id": {
+          "checked": 281,
+          "orphans": 0
+        },
+        "fg_code": {
+          "checked": 281,
+          "orphans": 0
+        }
+      },
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "production_plan.csv",
+      "table_name": "production_plan",
+      "source_row_count": 825,
+      "imported_row_count": 825,
+      "valid_row_count": 815,
+      "warning_row_count": 10,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "plan_line_id": 0,
+        "plan_version": 0,
+        "plan_status": 0,
+        "build_date": 0,
+        "so_id": 0,
+        "fg_code": 0,
+        "planned_qty": 0
+      },
+      "fk_checks": {
+        "so_id": {
+          "checked": 825,
+          "orphans": 0
+        },
+        "fg_code": {
+          "checked": 825,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 573,
+          "record_identifier": "PL-00823",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_plan",
+          "message": "Plan line PL-00823 schedules cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 583,
+          "record_identifier": "PL-00824",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_plan",
+          "message": "Plan line PL-00824 schedules cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 593,
+          "record_identifier": "PL-00825",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_plan",
+          "message": "Plan line PL-00825 schedules cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 800,
+          "record_identifier": "PL-00775",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00775 schedules FG HB-4B-BR whose BOM is pending."
+        },
+        {
+          "source_row_number": 805,
+          "record_identifier": "PL-00776",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00776 schedules FG HB-4B-BR whose BOM is pending."
+        },
+        {
+          "source_row_number": 809,
+          "record_identifier": "PL-00817",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00817 schedules FG HB-4B-BR whose BOM is pending."
+        },
+        {
+          "source_row_number": 811,
+          "record_identifier": "PL-00777",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00777 schedules FG HB-4B-BR whose BOM is pending."
+        },
+        {
+          "source_row_number": 816,
+          "record_identifier": "PL-00812",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00812 schedules FG CH-90-BC whose BOM is pending."
+        },
+        {
+          "source_row_number": 819,
+          "record_identifier": "PL-00778",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00778 schedules FG HB-4B-BR whose BOM is pending."
+        },
+        {
+          "source_row_number": 823,
+          "record_identifier": "PL-00813",
+          "severity": "warning",
+          "issue_type": "pending_bom_in_plan",
+          "message": "Plan line PL-00813 schedules FG CH-90-BC whose BOM is pending."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "production_actuals.csv",
+      "table_name": "production_actuals",
+      "source_row_count": 325,
+      "imported_row_count": 325,
+      "valid_row_count": 183,
+      "warning_row_count": 142,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "build_date": 0,
+        "so_id": 0,
+        "fg_code": 0,
+        "built_qty": 0
+      },
+      "fk_checks": {
+        "so_id": {
+          "checked": 325,
+          "orphans": 0
+        },
+        "fg_code": {
+          "checked": 325,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-09|SO-106|IC-2000-B",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-09 | SO-106 | IC-2000-B; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-12|SO-119|CH-90-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-12 | SO-119 | CH-90-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-15|SO-101|CH-60-BB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (8 rows) for 2026-10-15 | SO-101 | CH-60-BB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-15|SO-103|HB-2B-GB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-15 | SO-103 | HB-2B-GB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-15|SO-110|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-15 | SO-110 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-15|SO-111|CH-90-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-15 | SO-111 | CH-90-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-20|SO-119|CH-75-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-10-20 | SO-119 | CH-75-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-20|SO-129|HB-2B-GB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-10-20 | SO-129 | HB-2B-GB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-22|SO-107|CH-60-BB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-22 | SO-107 | CH-60-BB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-10-27|SO-104|CH-75-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-10-27 | SO-104 | CH-75-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-03|SO-104|CH-75-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-03 | SO-104 | CH-75-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-03|SO-104|CH-90-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-11-03 | SO-104 | CH-90-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-03|SO-132|HB-2B-GB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-03 | SO-132 | HB-2B-GB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-03|SO-139|IC-2100-B",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-03 | SO-139 | IC-2100-B; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-05|SO-115|CH-90-BB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-05 | SO-115 | CH-90-BB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-09|SO-116|CH-90-BB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (7 rows) for 2026-11-09 | SO-116 | CH-90-BB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-12|SO-133|CH-75-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (4 rows) for 2026-11-12 | SO-133 | CH-75-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-16|SO-114|CH-75-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-16 | SO-114 | CH-75-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-21|SO-144|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (6 rows) for 2026-11-21 | SO-144 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-23|SO-119|CH-90-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-23 | SO-119 | CH-90-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-23|SO-128|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (10 rows) for 2026-11-23 | SO-128 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-23|SO-139|IC-2000-B",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (4 rows) for 2026-11-23 | SO-139 | IC-2000-B; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-24|SO-128|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (4 rows) for 2026-11-24 | SO-128 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-24|SO-136|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-24 | SO-136 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-24|SO-144|CH-75-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-11-24 | SO-144 | CH-75-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-25|SO-123|CH-90-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (4 rows) for 2026-11-25 | SO-123 | CH-90-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-28|SO-134|CH-75-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (10 rows) for 2026-11-28 | SO-134 | CH-75-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-30|SO-117|CH-90-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-11-30 | SO-117 | CH-90-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-11-30|SO-140|CH-75-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (9 rows) for 2026-11-30 | SO-140 | CH-75-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-02|SO-106|CH-90-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (7 rows) for 2026-12-02 | SO-106 | CH-90-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-04|SO-124|CH-60-BB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-12-04 | SO-124 | CH-60-BB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-05|SO-111|CH-90-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-12-05 | SO-111 | CH-90-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-07|SO-145|CH-60-AB",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-12-07 | SO-145 | CH-60-AB; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-07|SO-145|CH-75-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (6 rows) for 2026-12-07 | SO-145 | CH-75-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-07|SO-159|IC-2000-B",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (3 rows) for 2026-12-07 | SO-159 | IC-2000-B; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-10|SO-117|CH-90-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-12-10 | SO-117 | CH-90-AS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-11|SO-166|CH-90-BS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-12-11 | SO-166 | CH-90-BS; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-14|SO-143|IC-2000-B",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (5 rows) for 2026-12-14 | SO-143 | IC-2000-B; all rows preserved."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "2026-12-14|SO-155|CH-90-AS",
+          "severity": "warning",
+          "issue_type": "repeated_actual_batch",
+          "message": "Multi-batch/shift actuals (2 rows) for 2026-12-14 | SO-155 | CH-90-AS; all rows preserved."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "purchase_orders.csv",
+      "table_name": "purchase_orders",
+      "source_row_count": 1558,
+      "imported_row_count": 1558,
+      "valid_row_count": 1558,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "po_id": 0,
+        "vendor_id": 0,
+        "buyer_id": 0,
+        "so_id": 0,
+        "created_at": 0,
+        "approved_at": 65,
+        "currency": 0,
+        "status": 0
+      },
+      "fk_checks": {
+        "vendor_id": {
+          "checked": 1558,
+          "orphans": 0
+        },
+        "buyer_id": {
+          "checked": 1558,
+          "orphans": 0
+        },
+        "so_id": {
+          "checked": 1558,
+          "orphans": 0
+        }
+      },
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "purchase_order_lines.csv",
+      "table_name": "purchase_order_lines",
+      "source_row_count": 2164,
+      "imported_row_count": 2164,
+      "valid_row_count": 2152,
+      "warning_row_count": 12,
+      "rejected_row_count": 0,
+      "duplicate_count": 5,
+      "null_counts": {
+        "po_line_id": 0,
+        "po_id": 0,
+        "rm_code": 0,
+        "qty": 0,
+        "unit_price": 0,
+        "promised_date": 0,
+        "qty_received": 0
+      },
+      "fk_checks": {
+        "po_id": {
+          "checked": 2164,
+          "orphans": 0
+        },
+        "rm_code": {
+          "checked": 2164,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 564,
+          "record_identifier": "PO-4421-1",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-4421-1 has qty_received (256) > qty (255)."
+        },
+        {
+          "source_row_number": 706,
+          "record_identifier": "PO-4529-2",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-4529-2 has qty_received (1276) > qty (1275)."
+        },
+        {
+          "source_row_number": 863,
+          "record_identifier": "PO-4650-1",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-4650-1 has qty_received (316) > qty (315)."
+        },
+        {
+          "source_row_number": 900,
+          "record_identifier": "PO-4678-1",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-4678-1 has qty_received (256) > qty (255)."
+        },
+        {
+          "source_row_number": 1147,
+          "record_identifier": "PO-4853-3",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-4853-3 has qty_received (316) > qty (315)."
+        },
+        {
+          "source_row_number": 1425,
+          "record_identifier": "PO-5042-1",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-5042-1 has qty_received (264) > qty (263)."
+        },
+        {
+          "source_row_number": 1542,
+          "record_identifier": "PO-5115-1",
+          "severity": "warning",
+          "issue_type": "over_received_po_line",
+          "message": "PO line PO-5115-1 has qty_received (1156) > qty (1155)."
+        },
+        {
+          "source_row_number": 2161,
+          "record_identifier": "PO-4266-1",
+          "severity": "warning",
+          "issue_type": "duplicate_po_line_id",
+          "message": "Exact duplicate po_line_id 'PO-4266-1' preserved with is_duplicate=True."
+        },
+        {
+          "source_row_number": 2162,
+          "record_identifier": "PO-4250-1",
+          "severity": "warning",
+          "issue_type": "duplicate_po_line_id",
+          "message": "Exact duplicate po_line_id 'PO-4250-1' preserved with is_duplicate=True."
+        },
+        {
+          "source_row_number": 2163,
+          "record_identifier": "PO-4184-1",
+          "severity": "warning",
+          "issue_type": "duplicate_po_line_id",
+          "message": "Exact duplicate po_line_id 'PO-4184-1' preserved with is_duplicate=True."
+        },
+        {
+          "source_row_number": 2164,
+          "record_identifier": "PO-4258-1",
+          "severity": "warning",
+          "issue_type": "duplicate_po_line_id",
+          "message": "Exact duplicate po_line_id 'PO-4258-1' preserved with is_duplicate=True."
+        },
+        {
+          "source_row_number": 2165,
+          "record_identifier": "PO-4206-1",
+          "severity": "warning",
+          "issue_type": "duplicate_po_line_id",
+          "message": "Exact duplicate po_line_id 'PO-4206-1' preserved with is_duplicate=True."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "receipts.csv",
+      "table_name": "receipts",
+      "source_row_count": 2196,
+      "imported_row_count": 2196,
+      "valid_row_count": 2190,
+      "warning_row_count": 6,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "receipt_id": 0,
+        "po_line_id": 0,
+        "gate_date": 346,
+        "grn_date": 0,
+        "qty": 0
+      },
+      "fk_checks": {
+        "po_line_id": {
+          "checked": 2196,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 707,
+          "record_identifier": "GRN-00708",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-00708 has gate_date (2026-10-16) > grn_date (2026-10-15)."
+        },
+        {
+          "source_row_number": 1234,
+          "record_identifier": "GRN-01236",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-01236 has gate_date (2026-10-07) > grn_date (2026-10-06)."
+        },
+        {
+          "source_row_number": 1348,
+          "record_identifier": "GRN-01350",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-01350 has gate_date (2026-10-10) > grn_date (2026-10-09)."
+        },
+        {
+          "source_row_number": 1378,
+          "record_identifier": "GRN-01380",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-01380 has gate_date (2026-10-28) > grn_date (2026-10-27)."
+        },
+        {
+          "source_row_number": 1902,
+          "record_identifier": "GRN-01908",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-01908 has gate_date (2026-11-11) > grn_date (2026-11-10)."
+        },
+        {
+          "source_row_number": 2139,
+          "record_identifier": "GRN-02146",
+          "severity": "warning",
+          "issue_type": "gate_date_after_grn_date",
+          "message": "Receipt GRN-02146 has gate_date (2026-12-04) > grn_date (2026-12-02)."
+        },
+        {
+          "source_row_number": null,
+          "record_identifier": "24_receipts",
+          "severity": "warning",
+          "issue_type": "uninspected_receipts",
+          "message": "24 receipts have no quality_checks record (pending IQC)."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "quality_checks.csv",
+      "table_name": "quality_checks",
+      "source_row_count": 2172,
+      "imported_row_count": 2172,
+      "valid_row_count": 2172,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "receipt_id": 0,
+        "checked_at": 0,
+        "qty_passed": 0,
+        "qty_rejected": 0,
+        "checked_by": 0
+      },
+      "fk_checks": {
+        "receipt_id": {
+          "checked": 2172,
+          "orphans": 0
+        },
+        "checked_by": {
+          "checked": 2172,
+          "orphans": 0
+        }
+      },
+      "warnings": [],
+      "rejected_records": []
+    },
+    {
+      "source_file": "inventory_snapshots.csv",
+      "table_name": "inventory_snapshots",
+      "source_row_count": 14512,
+      "imported_row_count": 14512,
+      "valid_row_count": 14512,
+      "warning_row_count": 0,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "snapshot_date": 0,
+        "rm_code": 0,
+        "so_id": 120,
+        "qty_usable": 0
+      },
+      "fk_checks": {
+        "rm_code": {
+          "checked": 14512,
+          "orphans": 0
+        },
+        "so_id": {
+          "checked": 14512,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": null,
+          "record_identifier": "RM-BKP-60,RM-BUR-BR,RM-GLS-90CV,RM-ICH-0001,RM-MTB-75",
+          "severity": "warning",
+          "issue_type": "missing_rm_snapshots",
+          "message": "5 RM products have no inventory snapshots: ['RM-BKP-60', 'RM-BUR-BR', 'RM-GLS-90CV', 'RM-ICH-0001', 'RM-MTB-75']."
+        }
+      ],
+      "rejected_records": []
+    },
+    {
+      "source_file": "value_chain_inbox.csv",
+      "table_name": "value_chain_inbox",
+      "source_row_count": 518,
+      "imported_row_count": 518,
+      "valid_row_count": 494,
+      "warning_row_count": 24,
+      "rejected_row_count": 0,
+      "duplicate_count": 0,
+      "null_counts": {
+        "customer": 0,
+        "so_id": 0,
+        "so_due_date": 0,
+        "so_value": 0,
+        "fg_code": 0,
+        "fg_name": 0,
+        "build_date": 0,
+        "planned_qty": 0,
+        "value_at_risk": 12,
+        "rm_code": 0,
+        "rm_name": 0,
+        "qty_needed": 0,
+        "qty_usable": 0,
+        "stage": 0,
+        "owner": 0,
+        "days_in_stage": 0,
+        "root_cause": 0,
+        "severity": 0,
+        "vendor": 105,
+        "po_id": 105
+      },
+      "fk_checks": {
+        "so_id": {
+          "checked": 518,
+          "orphans": 0
+        },
+        "fg_code": {
+          "checked": 518,
+          "orphans": 0
+        },
+        "rm_code": {
+          "checked": 518,
+          "orphans": 0
+        }
+      },
+      "warnings": [
+        {
+          "source_row_number": 72,
+          "record_identifier": "SO-128|CH-60-BB|RM-GLS-60B",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-GLS-60B has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 73,
+          "record_identifier": "SO-128|CH-60-BB|RM-BDY-60B",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-BDY-60B has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 74,
+          "record_identifier": "SO-128|CH-60-BB|RM-BAF-60",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-BAF-60 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 75,
+          "record_identifier": "SO-128|CH-60-BB|RM-MTR-BLDC",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-MTR-BLDC has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 76,
+          "record_identifier": "SO-128|CH-60-BB|RM-PCB-BLDC",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-PCB-BLDC has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 77,
+          "record_identifier": "SO-128|CH-60-BB|RM-HRN-BLDC",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-HRN-BLDC has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 78,
+          "record_identifier": "SO-128|CH-60-BB|RM-CTN-CH60",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-CTN-CH60 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 79,
+          "record_identifier": "SO-128|CH-60-BB|RM-EPS-CH60",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-EPS-CH60 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 80,
+          "record_identifier": "SO-128|CH-60-BB|RM-BKP-60",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-BKP-60 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 81,
+          "record_identifier": "SO-128|CH-60-BB|RM-MTB-60",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-MTB-60 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 82,
+          "record_identifier": "SO-128|CH-60-BB|RM-RMT-0001",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-RMT-0001 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 83,
+          "record_identifier": "SO-128|CH-60-BB|RM-TCH-0001",
+          "severity": "warning",
+          "issue_type": "null_value_at_risk",
+          "message": "Inbox row for SO-128 / CH-60-BB / RM-TCH-0001 has NULL value_at_risk."
+        },
+        {
+          "source_row_number": 118,
+          "record_identifier": "SO-113|RM-GLS-60B",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 119,
+          "record_identifier": "SO-113|RM-BDY-60B",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 120,
+          "record_identifier": "SO-113|RM-BAF-60",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 121,
+          "record_identifier": "SO-113|RM-MTR-AC",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 122,
+          "record_identifier": "SO-113|RM-PCB-AC",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 123,
+          "record_identifier": "SO-113|RM-HRN-AC",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 124,
+          "record_identifier": "SO-113|RM-CTN-CH60",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 125,
+          "record_identifier": "SO-113|RM-EPS-CH60",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 126,
+          "record_identifier": "SO-113|RM-BKP-60",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 127,
+          "record_identifier": "SO-113|RM-MTB-60",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 128,
+          "record_identifier": "SO-113|RM-CAP-0004",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        },
+        {
+          "source_row_number": 129,
+          "record_identifier": "SO-113|RM-SWT-0003",
+          "severity": "warning",
+          "issue_type": "cancelled_so_in_inbox",
+          "message": "Inbox row references cancelled SO SO-113."
+        }
+      ],
+      "rejected_records": []
+    }
+  ]
+}
